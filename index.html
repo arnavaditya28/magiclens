@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicLens — Live camera effects for video calls</title>
+  <meta name="description" content="MagicLens adds playful, real-time effects to the camera video you send in Google Meet. Processed entirely on your device.">
+  <link rel="icon" href="images/favicon.png">
+  <style>
+    :root { --bg: #141a2b; --panel: #1d2540; --line: #2c3657; --text: #eef0fa; --muted: #a8b0cc; --accent: #a993ff; --ok: #3ddc97; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(1200px 700px at 80% 0%, #262f55 0%, var(--bg) 60%) fixed; color: var(--text);
+           font: 17px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+    a { color: var(--accent); }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 28px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .1em; font-size: 18px; color: var(--text); text-decoration: none; }
+    .brand img { width: 36px; height: 36px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 22px; font-size: 15px; }
+    nav a:hover { color: var(--text); }
+    .hero { padding: 40px 0 28px; max-width: 720px; }
+    h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.07; margin: 0 0 18px; letter-spacing: -.01em; }
+    h1 em { font-style: normal; color: var(--accent); }
+    .lead { font-size: 20px; color: var(--muted); margin: 0 0 26px; }
+    .cta { display: inline-block; background: #7c5cff; color: #fff; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 10px; }
+    .soon { margin-left: 14px; color: var(--muted); font-size: 15px; }
+    .shot { width: 100%; border-radius: 16px; box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 1px var(--line); display: block; margin: 20px 0 56px; }
+    h2 { font-size: 28px; margin: 0 0 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-bottom: 56px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+    .card img { width: 100%; display: block; border-bottom: 1px solid var(--line); }
+    .card div { padding: 14px 18px 18px; }
+    .card h3 { margin: 0 0 4px; font-size: 18px; }
+    .card p { margin: 0; color: var(--muted); font-size: 15px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-bottom: 56px; }
+    .fact { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+    .fact b { display: block; margin-bottom: 4px; }
+    .fact span { color: var(--muted); font-size: 15px; }
+    ol { color: var(--muted); padding-left: 22px; margin: 0 0 56px; }
+    ol li { margin-bottom: 6px; }
+    kbd { background: var(--line); color: var(--text); border-radius: 5px; padding: 1px 6px; font: inherit; font-size: 14px; }
+    footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./"><img src="images/logo-300.png" alt="">MAGICLENS</a>
+      <nav><a href="#effects">Effects</a><a href="#privacy">Privacy</a><a href="https://github.com/arnavaditya28/magiclens/issues">Support</a></nav>
+    </header>
+
+    <section class="hero">
+      <h1>Live camera effects for your <em>video calls</em></h1>
+      <p class="lead">MagicLens is a free browser extension that adds playful, real-time effects to the camera video you send in Google Meet: freeze, snap-to-fade, pixel dissolve, spotlight and animated scenes. Everything is processed on your device.</p>
+      <span class="cta">Microsoft Edge Add-ons</span><span class="soon">Coming soon</span>
+    </section>
+
+    <img class="shot" src="images/1-overview.png" alt="MagicLens popup next to a video call with the PortalCam portal effect">
+
+    <section id="effects">
+      <h2>Five effects, one click each</h2>
+      <div class="grid">
+        <div class="card"><img src="images/2-snapfade.png" alt="SnapFade fading the video out"><div><h3>SnapFade</h3><p>Snap your fingers to fade out of the call. Snap again to come back, or return automatically.</p></div></div>
+        <div class="card"><img src="images/3-pixelexit.png" alt="PixelExit dissolving the video into pixels"><div><h3>PixelExit</h3><p>Dissolve into pixels and glitch out of the frame, then rebuild yourself.</p></div></div>
+        <div class="card"><img src="images/4-spotlight.png" alt="SpotlightMe lighting the face"><div><h3>SpotlightMe</h3><p>A soft stage spotlight that follows your face, always on or only while you speak.</p></div></div>
+        <div class="card"><img src="images/5-portalcam.png" alt="PortalCam snowfall scene"><div><h3>PortalCam</h3><p>Animated scenes around you: portal, starfield, snowfall or aurora.</p></div></div>
+        <div class="card"><img src="images/6-freezeframe.png" alt="FreezeFrame with a Video paused label"><div><h3>FreezeFrame</h3><p>Freeze your picture while your microphone keeps working.</p></div></div>
+      </div>
+    </section>
+
+    <section id="privacy">
+      <h2>Private and honest by design</h2>
+      <div class="facts">
+        <div class="fact"><b>On your device</b><span>Video and audio are processed locally. Nothing is recorded, stored or uploaded.</span></div>
+        <div class="fact"><b>No tracking</b><span>No accounts, analytics, ads or network requests of its own.</span></div>
+        <div class="fact"><b>Always clear</b><span>The panel says "Preview only" or "Outgoing effect active", and a banner shows while others see an effect.</span></div>
+        <div class="fact"><b>Meet only</b><span>Runs only on meet.google.com. The microphone is analysed only while a snap or voice trigger is on.</span></div>
+      </div>
+      <p style="margin:-30px 0 56px"><a href="privacy-policy.html">Read the full privacy policy →</a></p>
+    </section>
+
+    <section>
+      <h2>How to use</h2>
+      <ol>
+        <li>Install MagicLens and open (or reload) a Google Meet tab.</li>
+        <li>Turn on your camera in Meet.</li>
+        <li>Click the MagicLens icon, pick an effect and turn it on.</li>
+        <li>Shortcuts: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> turns the selected effect on or off, and <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> plays it.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <a href="privacy-policy.html">Privacy policy</a> · <a href="https://github.com/arnavaditya28/magiclens/issues">Support</a><br>
+      Google Meet is a trademark of Google LLC. MagicLens is an independent extension and is not affiliated with or endorsed by Google.
+    </footer>
+  </div>
+</body>
+</html>

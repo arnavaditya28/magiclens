@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MagicLens — Privacy Policy</title>
+  <link rel="icon" href="images/favicon.png">
+  <style>
+    body { margin: 0; background: #f6f7fb; color: #1d2333; font: 16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 64px; }
+    h1 { font-size: 32px; margin: 0 0 4px; }
+    h2 { font-size: 20px; margin: 32px 0 8px; }
+    .date { color: #5b6275; margin: 0 0 24px; }
+    .summary { background: #fff; border: 1px solid #dfe3ee; border-left: 4px solid #7c5cff; border-radius: 8px; padding: 16px 20px; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #dfe3ee; border-radius: 8px; overflow: hidden; }
+    th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid #eceff5; vertical-align: top; }
+    th { background: #f0f2f8; font-size: 14px; }
+    code { background: #eceff5; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="./">← MagicLens</a></p>
+  <h1>MagicLens Privacy Policy</h1>
+  <p class="date">Last updated: 14 December 2026</p>
+
+  <div class="summary">
+    <strong>In short:</strong> MagicLens processes your camera picture and, only when you turn on a snap or voice trigger,
+    your microphone sound, entirely on your own computer. It does not record, store, upload, sell or share any video,
+    audio or personal information. It has no servers, no accounts, no analytics and no advertising.
+  </div>
+
+  <h2>What MagicLens is</h2>
+  <p>MagicLens is a browser extension that adds visual effects (FreezeFrame, SnapFade, PixelExit, SpotlightMe and PortalCam)
+     to the camera video you send in Google Meet calls in your browser.</p>
+
+  <h2>Camera video</h2>
+  <p>When a Google Meet page asks your browser for your camera, MagicLens passes each video frame through the effect you
+     selected and gives the result back to the page, which then sends it to the call exactly as it would send your normal camera.
+     Frames are processed in your browser's memory and discarded immediately. MagicLens never saves frames, takes screenshots
+     or sends video anywhere. Camera permission itself is granted by you to Google Meet through your browser; MagicLens does not
+     request it separately.</p>
+
+  <h2>Microphone sound</h2>
+  <p>Only while an effect's trigger is set to <em>Finger snap</em> or <em>Only while I speak</em>, MagicLens measures the loudness
+     and sharpness of the microphone sound that Google Meet has already opened, to detect a finger snap or whether you are
+     speaking. This analysis happens on your computer, keeps no recording and stops as soon as that effect is turned off.
+     Your call audio is not changed.</p>
+
+  <h2>Settings</h2>
+  <p>Your effect choices and settings (for example fade duration or snap sensitivity) are saved with the browser's
+     <code>storage</code> feature on your computer only. They are not synced to any server by MagicLens. You can clear them by
+     removing the extension.</p>
+
+  <h2>Data we collect</h2>
+  <table>
+    <tr><th>Data</th><th>Collected or transmitted?</th></tr>
+    <tr><td>Camera video</td><td>No. Processed locally in memory, never stored or transmitted by MagicLens.</td></tr>
+    <tr><td>Microphone audio</td><td>No. Analysed locally only while a snap/voice trigger is on; never recorded or transmitted.</td></tr>
+    <tr><td>Effect settings</td><td>Stored locally in your browser only.</td></tr>
+    <tr><td>Personal information, browsing history, usage analytics</td><td>No.</td></tr>
+  </table>
+
+  <h2>Permissions and why they are needed</h2>
+  <table>
+    <tr><th>Permission</th><th>Why</th></tr>
+    <tr><td>Access to <code>meet.google.com</code></td><td>To apply effects to the camera video on Google Meet pages and to show the effect status in the extension window. MagicLens does not run on any other website.</td></tr>
+    <tr><td><code>storage</code></td><td>To remember your effect settings on your computer.</td></tr>
+  </table>
+
+  <h2>Third parties</h2>
+  <p>MagicLens contains no third-party code, trackers or remote scripts, and makes no network requests of its own.
+     Google Meet's own handling of your call is covered by Google's privacy policy.</p>
+
+  <h2>Children</h2>
+  <p>MagicLens does not knowingly collect any information from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the updated version will be published at this address with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: open an issue at <a href="https://github.com/arnavaditya28/magiclens/issues">github.com/arnavaditya28/magiclens/issues</a>.</p>
+</main>
+</body>
+</html>
